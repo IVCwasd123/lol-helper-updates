@@ -1,14 +1,16 @@
 {
- "version": "1.5.3",
+ "version": "1.6.0",
  "electron": "45.8.3",
  "files": [
-  "https://raw.githubusercontent.com/IVCwasd123/lol-helper-updates/main/versionen/LoL-Helper-1.5.3-Update.exe"
+  "https://raw.githubusercontent.com/IVCwasd123/lol-helper-updates/main/versionen/LoL-Helper-1.6.0-Update.exe"
  ],
- "size": 22431442,
- "sha256": "fb067ff3408da94b2b10b677282812a3c429ff431b5a26cbc655f73f8e15ab53",
+ "size": 22557064,
+ "sha256": "461f67fb45b29ad7337efad2f2b9bfeab3c2f2aa5e35600afbf23c9518ffd59e",
  "notes": [
-  "Der Runen-Knopf wählt die Seite jetzt in LoL aus und prüft, ob sie aktiv ist",
-  "Champions wechseln läuft weich, ohne schwarze Bilder",
-  "Im Champ Select reagiert die App schneller"
+  "Kurze Tour zum Durchklicken, auch später in den Einstellungen",
+  "Bilder und Licht im Hintergrund passen sich deinem Matchup an",
+  "Deine Bilanz gegen den Gegner im Champ Select",
+  "Ein Ziel nach jedem Game im Rückblick",
+  "Lanes folgen jedem Patch, und der Runen-Knopf ist im Game weg"
  ]
 }
