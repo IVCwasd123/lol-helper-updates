@@ -1,13 +1,14 @@
 {
- "version": "1.5.2",
+ "version": "1.5.3",
  "electron": "45.8.3",
  "files": [
-  "https://raw.githubusercontent.com/IVCwasd123/lol-helper-updates/main/versionen/LoL-Helper-1.5.2-Update.exe"
+  "https://raw.githubusercontent.com/IVCwasd123/lol-helper-updates/main/versionen/LoL-Helper-1.5.3-Update.exe"
  ],
- "size": 22426872,
- "sha256": "7fef11ed13aec98e7e5355efe1f9e113e33d2298478a1c0fc47b1e6f7255abce",
+ "size": 22431442,
+ "sha256": "fb067ff3408da94b2b10b677282812a3c429ff431b5a26cbc655f73f8e15ab53",
  "notes": [
-  "Riots Clips zu den Fähigkeiten: einfach mit der Maus auf eine Fähigkeit zeigen",
-  "Das Setup holt beim Installieren von selbst die neueste Version"
+  "Der Runen-Knopf wählt die Seite jetzt in LoL aus und prüft, ob sie aktiv ist",
+  "Champions wechseln läuft weich, ohne schwarze Bilder",
+  "Im Champ Select reagiert die App schneller"
  ]
 }
