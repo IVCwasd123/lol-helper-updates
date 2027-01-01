@@ -1,16 +1,16 @@
 {
- "version": "1.6.0",
+ "version": "1.7.0",
  "electron": "45.8.3",
  "files": [
-  "https://raw.githubusercontent.com/IVCwasd123/lol-helper-updates/main/versionen/LoL-Helper-1.6.0-Update.exe"
+  "https://raw.githubusercontent.com/IVCwasd123/lol-helper-updates/main/versionen/LoL-Helper-1.7.0-Update.exe"
  ],
- "size": 22557064,
- "sha256": "461f67fb45b29ad7337efad2f2b9bfeab3c2f2aa5e35600afbf23c9518ffd59e",
+ "size": 22557271,
+ "sha256": "d0e83f7c063a5c8db1025c6223d24f6d885a87e0d7dad0799b7c227f9ae9da54",
  "notes": [
-  "Kurze Tour zum Durchklicken, auch später in den Einstellungen",
-  "Bilder und Licht im Hintergrund passen sich deinem Matchup an",
-  "Deine Bilanz gegen den Gegner im Champ Select",
-  "Ein Ziel nach jedem Game im Rückblick",
-  "Lanes folgen jedem Patch, und der Runen-Knopf ist im Game weg"
+  "Im Champ Select zeigen freie Plätze ihre Lane, und dein Pick leuchtet beim Einloggen auf",
+  "Der Goldrand ums Matchup zeichnet sich, dann kommt die Winrate",
+  "Zwei Kurven im Rückblick: Werden Farm und KDA besser?",
+  "Antwortet U.GG nicht, siehst du sofort die zuletzt geladenen Zahlen",
+  "Schrift oben rechts ist auch auf hellen Bildern gut lesbar"
  ]
 }
