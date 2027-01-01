@@ -1,16 +1,13 @@
 {
- "version": "1.7.0",
+ "version": "1.7.1",
  "electron": "45.8.3",
  "files": [
-  "https://raw.githubusercontent.com/IVCwasd123/lol-helper-updates/main/versionen/LoL-Helper-1.7.0-Update.exe"
+  "https://raw.githubusercontent.com/IVCwasd123/lol-helper-updates/main/versionen/LoL-Helper-1.7.1-Update.exe"
  ],
- "size": 22557271,
- "sha256": "d0e83f7c063a5c8db1025c6223d24f6d885a87e0d7dad0799b7c227f9ae9da54",
+ "size": 22557867,
+ "sha256": "1c26d49b27564dbc910a055a5437d03d88bb1b95a74a5f87c544cb419c747736",
  "notes": [
-  "Im Champ Select zeigen freie Plätze ihre Lane, und dein Pick leuchtet beim Einloggen auf",
-  "Der Goldrand ums Matchup zeichnet sich, dann kommt die Winrate",
-  "Zwei Kurven im Rückblick: Werden Farm und KDA besser?",
-  "Antwortet U.GG nicht, siehst du sofort die zuletzt geladenen Zahlen",
-  "Schrift oben rechts ist auch auf hellen Bildern gut lesbar"
+  "Im Matchup steht jetzt, was du zuerst skillst und was du auf Level 1 bis 3 nimmst",
+  "Klappt das Laden von U.GG nicht, versucht es die App von allein weiter, auch im Game"
  ]
 }
