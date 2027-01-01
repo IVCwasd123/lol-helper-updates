@@ -1,16 +1,13 @@
 {
- "version": "1.5.1",
+ "version": "1.5.2",
  "electron": "45.8.3",
  "files": [
-  "https://raw.githubusercontent.com/IVCwasd123/lol-helper-updates/main/versionen/LoL-Helper-1.5.1-Update.exe"
+  "https://raw.githubusercontent.com/IVCwasd123/lol-helper-updates/main/versionen/LoL-Helper-1.5.2-Update.exe"
  ],
- "size": 22426424,
- "sha256": "c5996600bccf91ba93da21177d91aa7f1a1ac7e6cf4e1b9ccd71f34f710fd7f9",
+ "size": 22426872,
+ "sha256": "7fef11ed13aec98e7e5355efe1f9e113e33d2298478a1c0fc47b1e6f7255abce",
  "notes": [
-  "Eigene Ansicht im Champ Select mit beiden Teams und der Chance, wer gegen dich spielt",
-  "Jedes Matchup ohne laufendes Game vergleichen, links unter „Matchup“",
-  "Zu jeder Fähigkeit in den Tipps steht kurz, was sie macht",
-  "Der Runen-Knopf nimmt zuerst deine eigene Seite, wenn sie passt",
-  "In den Einstellungen siehst du, ob du die neueste Version hast"
+  "Riots Clips zu den Fähigkeiten: einfach mit der Maus auf eine Fähigkeit zeigen",
+  "Das Setup holt beim Installieren von selbst die neueste Version"
  ]
 }
