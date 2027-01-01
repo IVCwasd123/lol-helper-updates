@@ -1,0 +1,13 @@
+{
+ "version": "1.4.1",
+ "electron": "45.8.3",
+ "files": [
+  "https://raw.githubusercontent.com/IVCwasd123/lol-helper-updates/main/versionen/LoL-Helper-1.4.1-Update.exe"
+ ],
+ "size": 22389961,
+ "sha256": "29c28c9ab12f591b4a5e7b08d4989f1bdba7a8aaaf212c25300ec458a1f68595",
+ "notes": [
+  "Lobby und Champ Select werden ab Werk mitgelesen, in den Einstellungen abschaltbar",
+  "Updates kommen jetzt per Klick auf „Aktualisieren“"
+ ]
+}
