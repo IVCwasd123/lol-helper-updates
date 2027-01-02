@@ -1,13 +1,13 @@
 {
- "version": "1.7.1",
+ "version": "1.7.2",
  "electron": "45.8.3",
  "files": [
-  "https://raw.githubusercontent.com/IVCwasd123/lol-helper-updates/main/versionen/LoL-Helper-1.7.1-Update.exe"
+  "https://raw.githubusercontent.com/IVCwasd123/lol-helper-updates/main/versionen/LoL-Helper-1.7.2-Update.exe"
  ],
- "size": 22557867,
- "sha256": "1c26d49b27564dbc910a055a5437d03d88bb1b95a74a5f87c544cb419c747736",
+ "size": 22558783,
+ "sha256": "5531d63d1b838dd0a1378340a6e596e00337d51b6e1a2737a9347eb610d00bcb",
  "notes": [
-  "Im Matchup steht jetzt, was du zuerst skillst und was du auf Level 1 bis 3 nimmst",
-  "Klappt das Laden von U.GG nicht, versucht es die App von allein weiter, auch im Game"
+  "Seltene Gegner werden jetzt auch bei U.GG abgefragt",
+  "Deine Bilanz zeigt Siege, Niederlagen und Siegesserie pro Champion"
  ]
 }
